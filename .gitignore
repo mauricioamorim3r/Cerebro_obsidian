@@ -1,0 +1,14 @@
+# Windows / OneDrive local noise
+Thumbs.db
+Desktop.ini
+~$*
+*.tmp
+*.temp
+
+# Local editor/session state
+.claude/settings.local.json
+.obsidian/workspace.json
+**/.obsidian/workspace.json
+
+# Generated OS metadata
+.DS_Store
